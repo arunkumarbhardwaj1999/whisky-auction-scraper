@@ -1,0 +1,22 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Browser session - contains login cookies. NEVER commit.
+browser_profile/
+auth_storage.json
+
+# Credentials / proxy settings
+proxies.txt
+.env
+
+# Run output (scraped data, saved pages, logs)
+output/
+logs/
+*.bak
+*.tmp
+
+# Notes about the original client package (mentions leaked credentials)
+README_SECURITY.txt
